@@ -40,3 +40,50 @@ if usuario == 'admin' or senha == "1234":
     print('Login realizado com sucesso!!!')
 else: 
     print('Usuário ou senha incorretos!!!')
+# -------------------------------------------------------------------------------------------------
+    
+# Exemplo IFs encadeados (09/04/2026)
+nota = float(input('Digite sua nota: '))
+
+if nota >= 9:
+    print('Conceito A!!!')
+elif nota >= 7:
+    print('Conceito B!!!')
+elif nota >= 5:
+    print('Conceito C!!!')
+elif nota >= 3:
+    print('Conceito D!!!')
+else:
+    print('Conceito E!!!')
+# --------------------------------------------------------------------------------------------------
+
+# Aqui ele analisa todas as condições, IFs não encadeados (09/04/2026)
+nota = float(input('Digite sua nota: '))
+
+if nota >= 9:
+    print('Conceito A!!!')
+
+if nota >= 7:
+    print('Conceito B!!!')
+
+if nota >= 5:
+    print('Conceito C!!!')
+
+if nota >= 3:
+    print('Conceito D!!!')
+else:
+    print('Conceito E!!!')
+# ---------------------------------------------------------------------------------------------------
+    
+# IFs aninhados (09/04/2026)
+nota = float(input('Digite sua nota: '))
+frequencia = float(input('Digite sua frequência: '))
+
+if nota >= 7:
+    # aprovado por nota, mas precisa ter frequência
+    if frequencia >= 75:
+        print('Aluno aprovado por nota e frequência!!!')
+    else:
+        print('Reprovado por frequência baixa')
+else:
+    print('Reprovado por nota baixa.')
